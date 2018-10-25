@@ -4,3 +4,4 @@ Welcome to the git-real wiki!
 * bullet
 * bullet2
 
+Check the rules [rules](rules)
